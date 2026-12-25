@@ -2,7 +2,7 @@
 
 <div align="center">
 
-### ⚡ A Lightweight Linux Mint XFCE Setup
+### ⚡ A Lightweight Linux Mint XFCE Setup NOTE: but the time you might be reading this its gonna be outdated and archived!
 
 **Linux Mint XFCE • No bloat • No fluff • Just the essentials**
 
