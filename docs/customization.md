@@ -1,3 +1,0 @@
-# Customization
-
-The customisations applied.
